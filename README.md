@@ -1,6 +1,6 @@
 # Easton Hall Adventure
 
-A text-based adventure game where you explore Easton Hall, amy dorm building freshman year where you have dangerous encounters, and a few surprising twists. 
+A text-based survival adventure game where you explore Easton Hall, amy dorm building freshman year.
 
 ## Game Overview
 
@@ -11,7 +11,9 @@ You wake up in your dorm room feeling uncomfortably hot. From there, your choice
 - The Elevator
 - The Basement
 - The Laundry Room
-- And other locations
+- The Lobby
+- Outside
+- A Dark Hallway...
 
 ## How to Play
 ```
@@ -39,16 +41,18 @@ The game tracks various states that affect your journey:
 ## Room Guide
 - **Dorm**: Your starting point. Be careful with the window!
 - **Hallway**: Central hub connecting various locations
-- **Lounge**: Has two different scenarios depending on your conversation with the man...
+- **Lounge**: Has two different scenarios depending on your conversation with the man in the hallway...
 - **Bathroom**: A risky place with multiple interactions
 - **Elevator**: Your way to other floors, featuring a memorable character
 - **Laundry Room**: Contains some surprising discoveries
 - **Basement**: Dark and mysterious area
+- **Lobby**: explore and see what you can do there
+- **Dark Hallway**: make sure not to get lost
 - **Outside**: The final destination... kinda
 
 ## Death and Retrying
 If you die during your adventure, you'll be given the option to:
-- Try again (restarts from the beginning with fresh state)
+- Try again (restarts from the beginning)
 - Exit the game
 
 ## Credits
