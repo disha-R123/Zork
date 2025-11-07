@@ -1,4 +1,4 @@
-# Easton Hall Adventure
+# Zork Inspired Game
 
 A text-based survival adventure game where you explore Easton Hall, amy dorm building freshman year.
 
